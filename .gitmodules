@@ -4,3 +4,9 @@
 [submodule "infra-repo"]
 	path = infra-repo
 	url = https://github.com/baongdqu/infra-repo.git
+[submodule "lab1-repo"]
+	path = lab1-repo
+	url = https://github.com/baongdqu/lab1-repo.git
+[submodule "lab2-repo"]
+	path = lab2-repo
+	url = https://github.com/baongdqu/lab2-repo.git
