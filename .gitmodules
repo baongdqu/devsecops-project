@@ -10,3 +10,6 @@
 [submodule "lab2-repo"]
 	path = lab2-repo
 	url = https://github.com/baongdqu/lab2-repo.git
+[submodule "lab3-repo"]
+	path = lab3-repo
+	url = https://github.com/baongdqu/lab3-repo.git
